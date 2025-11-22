@@ -117,4 +117,4 @@ MIT
 
 ## 👨‍💻 Author
 
-Built as part of the Axiom Trade Frontend Assessment
+Built as part of the Eterna Frontend Frontend Assessment
