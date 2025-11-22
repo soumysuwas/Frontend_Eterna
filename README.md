@@ -2,6 +2,12 @@
 
 A pixel-perfect replica of Axiom Trade's token discovery table built with Next.js 14, TypeScript, and modern web technologies.
 
+## 🌐 Live Demo
+
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Live-brightgreen?style=for-the-badge&logo=vercel)](https://frontend-eterna-three.vercel.app/)
+
+**[View Live Application →](https://frontend-eterna-three.vercel.app/)**
+
 ## 🚀 Features
 
 - **Real-time Updates**: Mock WebSocket implementation with smooth color transitions for price changes
@@ -99,17 +105,20 @@ npm run build
 
 ## 📸 Screenshots
 
-*(Add your screenshots here after deployment)*
+### Desktop View (1920x1080)
+![Desktop View](screenshots/desktop.png)
+
+### Tablet View (768x1024)
+![Tablet View](screenshots/tablet.png)
+
+### Mobile View (375x667)
+![Mobile View](screenshots/mobile.png)
 
 ## 🚢 Deployment
 
-Ready to deploy to Vercel:
+**Live on Vercel:** [https://frontend-eterna-three.vercel.app/](https://frontend-eterna-three.vercel.app/)
 
-```bash
-vercel
-```
-
-Or connect your GitHub repository to Vercel for automatic deployments.
+The application is deployed and optimized for production on Vercel's edge network.
 
 ## 📝 License
 
